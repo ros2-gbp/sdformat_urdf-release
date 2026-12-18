@@ -2,11 +2,16 @@
 Changelog for package sdformat_urdf
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.1.1 (2026-07-20)
+3.0.1 (2026-12-18)
 ------------------
-* Include urdf_world types in sdformat_urdf plugin (`#45 <https://github.com/ros/sdformat_urdf/issues/45>`_) (`#48 <https://github.com/ros/sdformat_urdf/issues/48>`_)
+* Use urdf_parser_plugin/parser.hpp instead of the removed parser.h (`#49 <https://github.com/ros/sdformat_urdf/issues/49>`_)
+* Contributors: Christoph Fröhlich
+
+3.0.0 (2026-07-20)
+------------------
+* Include urdf_world types in sdformat_urdf plugin (`#45 <https://github.com/ros/sdformat_urdf/issues/45>`_)
 * Clamp urdf material rgba values to [0, 1] (`#44 <https://github.com/ros/sdformat_urdf/issues/44>`_)
-* Contributors: Rhys Mainwaring, mergify[bot]
+* Contributors: Rhys Mainwaring, Tobias Fischer
 
 2.1.0 (2026-02-17)
 ------------------
