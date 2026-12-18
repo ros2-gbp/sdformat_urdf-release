@@ -1,3 +1,28 @@
+## sdformat_urdf (rolling) - 3.0.1-1
+
+The packages in the `sdformat_urdf` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling --track rolling sdformat_urdf` on `Fri, 18 Dec 2026 21:04:18 -0000`
+
+These packages were released:
+- `sdformat_test_files`
+- `sdformat_urdf`
+
+Version of package(s) in repository `sdformat_urdf`:
+
+- upstream repository: https://github.com/ros/sdformat_urdf.git
+- release repository: https://github.com/ros2-gbp/sdformat_urdf-release.git
+- rosdistro version: `3.0.0-1`
+- old version: `3.0.0-1`
+- new version: `3.0.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## sdformat_urdf (lyrical) - 2.1.1-1
 
 The packages in the `sdformat_urdf` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical --track lyrical sdformat_urdf -e` on `Tue, 21 Jul 2026 09:16:04 -0000`
